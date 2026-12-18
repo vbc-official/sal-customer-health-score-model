@@ -1,0 +1,17 @@
+{
+  "name": "sal-customer-health-score-model",
+  "displayName": "Predictive Customer Health Scoring Using Usage, Support, and NPS (Mô hình chấm điểm sức khỏe khách hàng dự báo từ mức độ dùng, hỗ trợ và NPS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-customer-health-score-model",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Predictive Customer Health Scoring Using Usage, Support, and NPS | Mô hình chấm điểm sức khỏe khách hàng dự báo từ mức độ dùng, hỗ trợ và NPS - Xây dựng chỉ số Customer Health Score có",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-customer-health-score-model (Mô hình chấm điểm sức khỏe khách hàng dự báo từ mức độ dùng, hỗ trợ và NPS) to my current task",
+    "Validate inputs and checklist for sal-customer-health-score-model"
+  ]
+}
